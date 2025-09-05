@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 300px;
+}
+
+.book {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.book img {
+  margin-right: 10px;
+  border-radius: 4px;
+}
